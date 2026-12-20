@@ -108,7 +108,7 @@ rejects hand edits to any generated bundle.
 
 - Docs: [dynamoi.com/docs/mcp-server](https://dynamoi.com/docs/mcp-server)
 - Help: [dynamoi.com/support](https://dynamoi.com/support) or
-  support@dynamoi.com (we reply within 24 hours)
+  https://dynamoi.com/support (we reply within 24 hours)
 - [Privacy policy](https://dynamoi.com/privacy-policy) and
   [terms of service](https://dynamoi.com/terms-of-service)
 
