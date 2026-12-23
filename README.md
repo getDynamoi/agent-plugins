@@ -1,6 +1,6 @@
 # Dynamoi Agent Plugins
 
-**Music promotion and distribution, built for AI agents.**
+**Create a Smart Link from a Spotify URL. Compare campaign costs, saves and follows.**
 
 Official [Dynamoi](https://dynamoi.com) plugins for **Claude Code**, **Claude
 Cowork**, **Gemini CLI** and **Hermes Agent**. Each one connects your agent to Dynamoi's hosted

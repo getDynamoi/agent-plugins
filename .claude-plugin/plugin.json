@@ -3,7 +3,7 @@
   "name": "dynamoi",
   "displayName": "Dynamoi",
   "version": "1.1.0",
-  "description": "Music promotion and distribution, built for AI agents. Promote a song on Spotify or promote a video on YouTube, check campaign results, and make a free smart link for music or a free link in bio for musicians. Distribution is optional.",
+  "description": "Create a Smart Link from a Spotify URL. Compare campaign costs, saves and follows. Check which playlists added your song or prepare a Spotify campaign for review.",
   "author": {
     "name": "Dynamoi",
     "email": "support@dynamoi.com",

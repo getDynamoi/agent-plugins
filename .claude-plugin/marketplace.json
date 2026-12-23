@@ -6,13 +6,13 @@
     "email": "support@dynamoi.com",
     "url": "https://dynamoi.com"
   },
-  "description": "Official Dynamoi plugins for Claude Code and Claude Cowork. Music promotion and distribution, built for AI agents. Promote a song on Spotify or promote a video on YouTube, and make a free smart link for music or a free link in bio for musicians.",
+  "description": "Create a Smart Link from a Spotify URL. Compare campaign costs, saves and follows. Check which playlists added your song or prepare a Spotify campaign for review.",
   "plugins": [
     {
       "name": "dynamoi",
       "displayName": "Dynamoi",
       "source": "./",
-      "description": "Music promotion and distribution, built for AI agents. Promote a song on Spotify or promote a video on YouTube, check campaign results, and make a free smart link for music or a free link in bio for musicians. Distribution is optional.",
+      "description": "Create a Smart Link from a Spotify URL. Compare campaign costs, saves and follows. Check which playlists added your song or prepare a Spotify campaign for review.",
       "category": "productivity",
       "tags": [
         "music-promotion",
