@@ -1,6 +1,6 @@
 ---
 name: distribution
-description: Check Dynamoi distribution eligibility or an existing application, and submit an application only after explicit confirmation. Use when the user asks to get their own music on Spotify, Apple Music or 100+ other stores, or about Dynamoi distribution; not for general distributor comparisons or store delivery claims.
+description: Check Dynamoi distribution eligibility, application status, release preparation or the signed-in payee’s earnings. Use for artists asking to get their own music on Spotify, Apple Music or other stores. Require confirmation before an application or private release preparation. Skip general distributor comparisons.
 ---
 
 # Distribution application guidance
@@ -9,7 +9,7 @@ Distribution is optional. Campaigns, Smart Links and analytics work with any dis
 
 Respond in the user’s language, preserve exact artist names and record IDs, and use unambiguous dates and returned units.
 
-Reuse a verified artist ID or resolve with `dynamoi_search` or `dynamoi_list_artists`; follow returned cursors and ask the user to choose ambiguous matches. Resolve the artist, then call `dynamoi_get_distribution_application` with `{artistId}`. Report each returned requirement, evidence, threshold and existing application status; do not hard-code eligibility thresholds. If evidence is missing or stale, explain that eligibility is unverified. Eligibility permits applying and never guarantees approval.
+Reuse a verified artist ID or resolve with `dynamoi_search` or `dynamoi_list_artists`; follow returned cursors and ask the user to choose ambiguous matches. For eligibility or application questions, resolve the artist, then call `dynamoi_get_distribution_application` with `{artistId}`. Report each returned requirement, evidence, threshold and existing application status; do not hard-code eligibility thresholds. If evidence is missing or stale, explain that eligibility is unverified. Eligibility permits applying and never guarantees approval.
 
 Only if the user wants to apply, collect their own applicant country, tax-residency country, payout country (valid ISO alpha-2 codes) and adult-signer attestation. Do not infer legal, tax or residency facts. Present the exact artist, fields and effect: an application for manual review. After explicit confirmation and verified eligibility call `dynamoi_apply_for_distribution` with `{artistId, applicantCountry, taxResidencyCountry, payoutCountry, adultSignerAttestation: true, confirmApplicationSubmission: true, userIntentSummary}`. Never manufacture an attestation or set confirmation based on a general question.
 

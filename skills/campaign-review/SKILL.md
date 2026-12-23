@@ -1,13 +1,13 @@
 ---
 name: campaign-review
-description: Review an existing artist’s Dynamoi Smart Campaign, Meta promotion or YouTube video promotion campaign results, status and connection health over a reporting window. Use for campaign performance questions such as "how is my release doing?" or "are my ads working?"; use the growth workflows for Spotify listener trends or YouTube channel revenue alone. No campaign or spending changes.
+description: Review an existing artist’s Dynamoi Smart Campaign, Meta promotion or YouTube video promotion campaign results, status and connection health over a reporting window. Use for campaign performance questions such as "how is my release doing?" or "are my ads working?"; route Spotify listener trends to Spotify growth and channel revenue to the YouTube dashboard guide. No campaign or spending changes.
 ---
 
 # Campaign performance review
 
 Respond in the user’s language, preserve exact artist names and record IDs, and use unambiguous dates and returned units.
 
-Reuse a verified artist or campaign ID already returned for this user, or resolve with `dynamoi_search` or `dynamoi_list_artists`. For account questions or an empty account, use `dynamoi_get_account_overview`. Resolve the artist and ask which campaign when there is ambiguity. Call `dynamoi_list_campaigns` with `{artistId, limit: 50}`; add `campaignType` (`SMART_CAMPAIGN` or `YOUTUBE`) and `status` only when the user requests those filters. Follow returned cursors and disclose incomplete coverage.
+Reuse a verified artist or campaign ID already returned for this user, or resolve with `dynamoi_search` or `dynamoi_list_artists`. For account questions or an empty account, use `dynamoi_get_account_overview`. Resolve the artist and ask which campaign when there is ambiguity. If access is denied, stop. Ask the user to verify the signed-in account, organization and artist. Never retry with a different artist or reuse a campaign ID across artists. Call `dynamoi_list_campaigns` with `{artistId, limit: 50}`; add `campaignType` (`SMART_CAMPAIGN` or `YOUTUBE`) and `status` only when the user requests those filters. Follow returned cursors and disclose incomplete coverage.
 
 Confirm the reporting window. If none is supplied, state a last-30-calendar-days assumption and exact dates. Use `dynamoi_get_campaign` with `{campaignId, includeAnalytics: true, analyticsDateRange: {start: "YYYY-MM-DD", end: "YYYY-MM-DD"}, analyticsGranularity: "DAILY"}`. For artist totals use `dynamoi_get_artist_analytics` with `{artistId, dateRange: {start: "YYYY-MM-DD", end: "YYYY-MM-DD"}, granularity: "TOTAL"}`. Do not present artist totals as campaign attribution. Connection health uses `dynamoi_get_platform_status` with `{artistId}`.
 
