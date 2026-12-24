@@ -1,15 +1,21 @@
 ---
 name: smart-links
-description: Inspect, create or customize a Spotify Smart Link or artist hub when requested, including "make a link for my song" and explicit requests to create a Spotify release landing page. Use for existing link analytics, descriptions and themes; not generic landing-page design or advice, Spotify trivia, playlist URLs or unavailable pre-saves.
+description: Turn a Spotify track or album into one link fans can use to choose where to listen. Create an artist hub, edit a page or see which services fans clicked. Use for a specific release or artist, not general website advice.
 ---
 
 # Smart Links
+
+For “make one link for my song”, ask for the Spotify track or album URL if missing. Explain that fans can choose their streaming service. If the artist wants a page for all their music, ask for their Spotify artist profile. A request to find a page or check clicks gives no permission to create or edit it.
 
 Smart Links are free public landing pages on streamit.fm. There is no per-link charge and no subscription gate.
 
 Respond in the user’s language, preserve exact artist names and record IDs, and use unambiguous dates and returned units.
 
 Inspection never creates a link. When the link is known, call `dynamoi_get_smart_link` directly using its link ID or artist ID plus Spotify URL; settings-only reads use artistId and `includeArtistSettings: true`. Otherwise, call `dynamoi_list_smart_links` with `{artistId, limit: 50}` and optional `query`. Then call `dynamoi_get_smart_link` with `{playLinkId}`. Request `includeAnalytics: true` and `dateRange: {start: "YYYY-MM-DD", end: "YYYY-MM-DD"}` only for a requested analytics review; request `includeArtistSettings: true` only when needed.
+
+## Where fans went
+
+For one page, request `includeAnalytics: true` and add `includeBreakdowns: true` for countries and services. Show visits, service clicks, dates and any gaps. People can choose multiple services. Clicks cannot establish streams, saves or royalties. For trends across pages, use `dynamoi_get_artist_analytics` and explain that daily visitors can recur across dates and links.
 
 ## Creation for an existing artist
 
