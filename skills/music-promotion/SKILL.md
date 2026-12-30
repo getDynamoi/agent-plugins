@@ -62,9 +62,6 @@ When sign-in expires, use the host's normal reconnection flow. On a scope error,
   `dynamoi_get_playlist_analytics`, `dynamoi_get_audience_analytics`.
   Keep dates and coverage with each number.
   Flag missing observations. Compare equal periods and verify the recording before joining reports. A rise in royalties after an ad does not establish causation.
-- **One-off YouTube promotion:** if both Shop tools are advertised and authorized, use
-  `dynamoi_shop_get_quote` and get the user's confirmation before requesting an unpaid Stripe Checkout
-  link with `dynamoi_shop_create_checkout`. Otherwise, direct the user to https://dynamoi.com/dashboard.
 
 ### Distribution
 
